@@ -1,0 +1,120 @@
+/**
+ * Re-apply light semantic tokens whenever the OS prefers dark so previews and
+ * local shells stay in light mode unless a flow explicitly opts into dark.
+ * Keep in sync with sass-generated/variables.css :root.
+ */
+html {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-primary-strong: #004299;
+    --background-primary-medium: #1576db;
+    --background-primary-weak: #dfedff;
+    --background-negative-strong: #e12e3a;
+    --background-negative-weak: #ffd1d1;
+    --background-notice-strong: #ffa905;
+    --background-notice-weak: #fff2cc;
+    --background-positive-strong: #158939;
+    --background-positive-weak: #dbf0e2;
+    --background-offset-1-strong: #e8e1e1;
+    --background-offset-1-medium: #f5f0f0;
+    --background-offset-1-weak: #fafafa;
+    --background-offset-2-strong: #d8e7f7;
+    --background-offset-2-medium: #ecf2f8;
+    --background-offset-2-weak: #f5f8fa;
+    --background-neutral-strong: #101010;
+    --background-neutral-medium: #7e7e7e;
+    --background-neutral-weak: #ebebeb;
+    --background-neutral-inverse: #ffffff;
+    --background-universal-light: #ffffff;
+    --background-universal-dark: #101010;
+    --text-neutral-strong: #282828;
+    --text-neutral-moderate: #414244;
+    --text-neutral-medium: #7e7e7e;
+    --text-neutral-weak: #cacaca;
+    --text-neutral-inverse: #ffffff;
+    --text-primary-strong: #004299;
+    --text-primary-medium: #1576db;
+    --text-positive-strong: #158939;
+    --text-negative-strong: #e12e3a;
+    --text-notice-strong: #ffa905;
+    --text-universal-dark: #101010;
+    --text-universal-light: #ffffff;
+    --text-primary-variant: #004299;
+    --surface-level-1: #ffffff;
+    --surface-level-2: #ffffff;
+    --surface-level-3: #fafafa;
+    --surface-level-4: #f5f5f5;
+    --icon-neutral-strong: #282828;
+    --icon-neutral-moderate: #414244;
+    --icon-neutral-medium: #7e7e7e;
+    --icon-neutral-weak: #cacaca;
+    --icon-neutral-inverse: #ffffff;
+    --icon-primary-strong: #004299;
+    --icon-primary-medium: #1576db;
+    --icon-positive-strong: #158939;
+    --icon-notice-strong: #ffa905;
+    --icon-negative-strong: #e12e3a;
+    --icon-universal-dark: #282828;
+    --icon-universal-light: #ffffff;
+    --icon-primary-variant: #004299;
+    --border-neutral-strong: #282828;
+    --border-neutral-medium: #7e7e7e;
+    --border-neutral-weak: #ebebeb;
+    --border-neutral-inverse: #ffffff;
+    --border-primary-strong: #004299;
+    --border-primary-medium: #1576db;
+    --border-positive-strong: #158939;
+    --border-notice-strong: #ffa905;
+    --border-negative-strong: #e12e3a;
+    --border-offset-1-strong: #e8e1e1;
+    --border-offset-1-medium: #f5f0f0;
+    --border-offset-2-strong: #d8e7f7;
+    --border-offset-2-medium: #ecf2f8;
+    --border-primary-variant: #004299;
+    --overlay-strong: rgba(16, 16, 16, 0.7019607843);
+    --overlay-weak: rgba(16, 16, 16, 0.1294117647);
+    --brand-primary: #00b8f5;
+    --brand-secondary: #012a72;
+    --button-background-pressed-primary: #414244;
+    --button-background-pressed-secondary: #f5f5f5;
+    --button-background-pressed-tertiary: #f5f8fa;
+    --button-background-pressed-tonal: #f5f8fa;
+    --segmented-control-background-surface: #ebebeb;
+    --segmented-control-background-active: #ffffff;
+    --badge-icon-highlight: #382808;
+    --badge-background-highlight: #ffd78c;
+    --badge-text-highlight: #382808;
+    --chips-background-offset-weak: #f5f5f5;
+    --chips-stroke-offset-weak: #dfe0e2;
+    --chips-text-disabled-weak: #ffffff;
+    --chips-icon-weak: #ffffff;
+    --switch-disable-thumb: #ffffff;
+    --pastel-01-strong: #4d49b8;
+    --pastel-01-weak: #e6e5ff;
+    --pastel-02-strong: #326691;
+    --pastel-02-weak: #d5e7f6;
+    --pastel-03-strong: #147361;
+    --pastel-03-weak: #baf3e9;
+    --pastel-04-strong: #009954;
+    --pastel-04-weak: #c0ffbe;
+    --pastel-05-strong: #3e5513;
+    --pastel-05-weak: #cedcb4;
+    --pastel-06-strong: #97770c;
+    --pastel-06-weak: #feebac;
+    --pastel-07-strong: #6f503c;
+    --pastel-07-weak: #ffe0bc;
+    --pastel-08-strong: #a52b2b;
+    --pastel-08-weak: #ffdddd;
+    --pastel-09-strong: #b83380;
+    --pastel-09-weak: #ffceea;
+    --pastel-10-strong: #84161d;
+    --pastel-10-weak: #f9c9cc;
+    --pastel-11-strong: #7649b8;
+    --pastel-11-weak: #f0e6ff;
+    --pastel-12-strong: #a749b8;
+    --pastel-12-weak: #f1d5f6;
+  }
+}

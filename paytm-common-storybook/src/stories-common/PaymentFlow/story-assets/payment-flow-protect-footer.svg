@@ -1,0 +1,20 @@
+<svg width="374" height="124" viewBox="0 0 374 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="11.14" height="10.47" patternUnits="userSpaceOnUse">
+      <rect width="3.343" height="3.343" fill="rgba(255,255,255,0.4)" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="374" height="124" fill="#263B47"/>
+  <rect width="374" height="124" fill="url(#grid)" opacity="0.9"/>
+  <image href="./overlay-footer/ellipse.svg" x="-67" y="-80" width="522" height="245" opacity="0.5"/>
+  <image href="./overlay-footer/side-lines.svg" x="-15.2" y="-0.4" width="120.364" height="147.727"/>
+  <g transform="translate(389.2 -0.4) scale(-1 1)">
+    <image href="./overlay-footer/side-lines.svg" x="0" y="0" width="120.364" height="147.727"/>
+  </g>
+  <image href="./overlay-footer/glow-line.svg" x="66.533" y="72.5" width="244" height="4.498" opacity="0.5"/>
+  <image href="./overlay-footer/shield.svg" x="103" y="51.847" width="30.78" height="37.555"/>
+  <image href="./overlay-footer/powered-by.svg" x="139.123" y="57.359" width="51.965" height="9.015"/>
+  <image href="./overlay-footer/logo.svg" x="139.12" y="67.243" width="60.464" height="18.402"/>
+  <image href="./overlay-footer/protect.svg" x="204.009" y="70.154" width="68.991" height="15.491"/>
+</svg>

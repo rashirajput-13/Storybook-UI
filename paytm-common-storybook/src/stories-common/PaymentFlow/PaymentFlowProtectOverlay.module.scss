@@ -1,0 +1,160 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: min(100%, 376px);
+  min-height: 812px;
+  height: 100%;
+  transform: translateX(-50%);
+  background: getColorVariable(--overlay-strong);
+  z-index: 10;
+  overflow: hidden;
+}
+
+.inner {
+  min-height: 812px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.modal {
+  width: 344px;
+  margin: 130px auto 0;
+  padding: 24px 16px 40px;
+  border-radius: 28px;
+  background: getColorVariable(--surface-level-4);
+  box-sizing: border-box;
+  position: relative;
+}
+
+.dismissButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: getColorVariable(--background-neutral-weak);
+  color: getColorVariable(--icon-neutral-medium);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+  }
+}
+
+.modalBody {
+  width: 312px;
+}
+
+.hero {
+  width: 312px;
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.content {
+  width: 312px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  width: 298px;
+  margin: 0 auto;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: -0.2px;
+}
+
+.infoCard {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  background: getColorVariable(--surface-level-2);
+  box-sizing: border-box;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.infoRow + .infoRow {
+  margin-top: 12px;
+}
+
+.infoLabel {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.infoValue {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.secondaryAction {
+  width: 100%;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: getColorVariable(--text-primary-medium);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+}
+
+.footerWrap {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 24px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.footerArt {
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  display: block;
+}

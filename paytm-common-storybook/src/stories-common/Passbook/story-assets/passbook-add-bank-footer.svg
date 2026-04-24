@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 40.9857 45.9226" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1261153569">
+<foreignObject x="-17.6526" y="-27.9839" width="102.023" height="114.065"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(24px);clip-path:url(#bgblur_0_0_4_clip_path);height:100%;width:100%"></div></foreignObject><path id="Stroke 71" data-figma-bg-blur-radius="48.0022" d="M36.3686 38.0788H30.3496V20.0183H36.3686V38.0788Z" fill="var(--fill-0, white)"/>
+<foreignObject x="-43.123" y="-27.9838" width="102.023" height="114.065"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(24px);clip-path:url(#bgblur_1_0_4_clip_path);height:100%;width:100%"></div></foreignObject><path id="Stroke 84" data-figma-bg-blur-radius="48.0022" d="M10.8982 38.0789H4.87914V20.0183H10.8982V38.0789Z" fill="var(--fill-0, white)"/>
+<foreignObject x="-30.3879" y="-27.9839" width="102.023" height="114.065"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(24px);clip-path:url(#bgblur_2_0_4_clip_path);height:100%;width:100%"></div></foreignObject><path id="Stroke 85" data-figma-bg-blur-radius="48.0022" d="M23.6333 38.0788H17.6143V20.0183H23.6333V38.0788Z" fill="var(--fill-0, white)"/>
+<path id="Fill 74" fill-rule="evenodd" clip-rule="evenodd" d="M40.1254 41.9196H0V41.5238L40.1254 41.0986V41.9196Z" fill="var(--fill-0, #0A2144)"/>
+<path id="Stroke 83" fill-rule="evenodd" clip-rule="evenodd" d="M39.8394 17.6658H1.16734C0.533976 17.6658 0.0205188 17.1528 0.0205188 16.52V9.6956C0.0205188 9.24294 0.287841 8.83216 0.702574 8.64839L20.0169 0.0981905C20.3122 -0.0324295 20.6494 -0.0328799 20.9447 0.09774L40.3028 8.64884C40.718 8.83216 40.9857 9.24339 40.9857 9.6965V16.52C40.9857 17.1528 40.4727 17.6658 39.8394 17.6658Z" fill="var(--fill-0, #284ABD)"/>
+<path id="Fill 82" fill-rule="evenodd" clip-rule="evenodd" d="M23.2103 8.83299C23.2103 10.3261 21.9983 11.5368 20.5036 11.5368C19.0089 11.5368 17.7969 10.3261 17.7969 8.83299C17.7969 7.33987 19.0089 6.12916 20.5036 6.12916C21.9983 6.12916 23.2103 7.33987 23.2103 8.83299" fill="var(--fill-0, #FCFEFF)"/>
+<g id="Union">
+</g>
+<path id="Stroke 75" fill-rule="evenodd" clip-rule="evenodd" d="M0.432617 44.0025C0.432617 45.0629 1.29227 45.9226 2.3527 45.9226H38.6379C39.6983 45.9226 40.558 45.0629 40.558 44.0025V40.0104C40.558 38.95 39.6983 38.0903 38.6379 38.0903H2.3527C1.29227 38.0903 0.432617 38.95 0.432617 40.0104V44.0025Z" fill="var(--fill-0, #284ABD)"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_4_clip_path" transform="translate(17.6526 27.9839)"><path d="M36.3686 38.0788H30.3496V20.0183H36.3686V38.0788Z"/>
+</clipPath><clipPath id="bgblur_1_0_4_clip_path" transform="translate(43.123 27.9838)"><path d="M10.8982 38.0789H4.87914V20.0183H10.8982V38.0789Z"/>
+</clipPath><clipPath id="bgblur_2_0_4_clip_path" transform="translate(30.3879 27.9839)"><path d="M23.6333 38.0788H17.6143V20.0183H23.6333V38.0788Z"/>
+</clipPath></defs>
+</svg>

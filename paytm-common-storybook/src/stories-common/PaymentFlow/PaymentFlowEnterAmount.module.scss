@@ -1,0 +1,266 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  min-height: 100vh;
+  background: getColorVariable(--surface-level-1);
+  overflow: hidden;
+}
+
+.content {
+  min-height: 100vh;
+  padding: 30px 0 48px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.header {
+  height: 56px;
+  padding: 16px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.headerButton {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: getColorVariable(--icon-neutral-strong);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+}
+
+.payeeSection {
+  width: 274px;
+  margin: 6px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.payeeMeta {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.payeeNameRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.payeeName {
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+.verifiedBadge {
+  width: 15.03px;
+  height: 17.8px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.payeeSubtitle {
+  width: 100%;
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: center;
+}
+
+.payeeIdentifier {
+  width: 100%;
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+
+.amountSection {
+  width: 270.5px;
+  margin: 72px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.amountRow {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  color: getColorVariable(--text-neutral-moderate);
+}
+
+.currencySymbol {
+  margin-top: 1px;
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 48px;
+}
+
+.amountValue {
+  margin-left: 1.5px;
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 70px;
+  font-weight: 600;
+  line-height: 60px;
+  letter-spacing: -1.4px;
+}
+
+.amountLabel {
+  width: 100%;
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: center;
+}
+
+.bottomCluster {
+  width: 352px;
+  margin: 72px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.addMessageButton {
+  min-width: 129px;
+  height: 36px;
+  padding: 8px 12px;
+  border: 1px dashed getColorVariable(--border-neutral-weak);
+  border-radius: 16px 16px 0 16px;
+  background: getColorVariable(--surface-level-1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.addMessageIcon {
+  width: 12px;
+  height: 12px;
+  color: getColorVariable(--icon-neutral-moderate);
+  flex-shrink: 0;
+}
+
+.addMessageLabel {
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.keypad {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.keypadRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 108px);
+  gap: 10px;
+}
+
+.keypadFooterRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 50px 50px 108px 108px;
+  gap: 8px 10px;
+}
+
+.keypadKey {
+  height: 54px;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: getColorVariable(--surface-level-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plusKey {
+  background: getColorVariable(--background-primary-weak);
+}
+
+.decimalKey {
+  opacity: 0.7;
+}
+
+.zeroKey {
+  opacity: 0.7;
+}
+
+.deleteKey {
+  opacity: 0.7;
+}
+
+.keypadKeyLabel {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.deleteKeyInner {
+  width: 37.17px;
+  height: 20.33px;
+  display: block;
+  color: getColorVariable(--text-neutral-strong);
+}
+
+.deleteKeyIcon {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 360px) {
+  .content {
+    padding-bottom: 32px;
+  }
+
+  .bottomCluster {
+    width: calc(100% - 24px);
+  }
+
+  .keypadRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .keypadFooterRow {
+    grid-template-columns: 50px 50px minmax(0, 1fr) minmax(0, 1fr);
+  }
+}

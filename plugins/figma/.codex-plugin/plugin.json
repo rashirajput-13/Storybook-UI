@@ -1,0 +1,50 @@
+{
+  "name": "figma",
+  "version": "0.1.0",
+  "description": "Local Codex plugin for Figma → design-system handoff in this repo (layouts, tokens, hi-pods flows).",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "https://www.figma.com/developers",
+  "repository": "[TODO: https://github.com/author/plugin]",
+  "license": "MIT",
+  "keywords": [
+    "figma",
+    "design-system",
+    "layout",
+    "pods"
+  ],
+  "skills": "[TODO: ./skills/]",
+  "hooks": "[TODO: ./hooks.json]",
+  "mcpServers": "[TODO: ./.mcp.json]",
+  "apps": "[TODO: ./.app.json]",
+  "interface": {
+    "displayName": "Figma",
+    "shortDescription": "Figma handoff prompts and flows for PODS AI WGMI.",
+    "longDescription": "Use with repo docs: prompts/hi-pods.md, layout pattern catalog, and paytm-common-storybook tokens. Wire MCP or skills here when you connect the Figma API or desktop MCP.",
+    "developerName": "PODS AI WGMI (local)",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://www.figma.com/",
+    "privacyPolicyURL": "https://www.figma.com/legal/privacy/",
+    "termsOfServiceURL": "https://www.figma.com/legal/terms-of-service/",
+    "defaultPrompt": [
+      "Open prompts/hi-pods.md and pick MODE A–E for Figma → layout/code.",
+      "Map a Figma frame to an LP-* pattern from docs/layout-references.",
+      "List design-token gaps vs paytm-common-storybook configs."
+    ],
+    "brandColor": "#F24E1E",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}

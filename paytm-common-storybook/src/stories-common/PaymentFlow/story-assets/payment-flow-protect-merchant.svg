@@ -1,0 +1,13 @@
+<svg width="312" height="180" viewBox="0 0 312 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="312" height="180" fill="#F5F5F5"/>
+  <g transform="translate(84 6)">
+    <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/vector-3.png" x="0" y="41" width="13" height="106" opacity="0.45"/>
+    <g transform="rotate(9.55 114 85)">
+      <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/vector-4.png" x="22" y="0" width="150" height="170"/>
+      <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/vector-5.png" x="29" y="7" width="136" height="154"/>
+      <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/vector-6.png" x="60" y="16" width="37" height="11"/>
+      <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/mask-group.png" x="66" y="54" width="56" height="68" opacity="0.82"/>
+    </g>
+  </g>
+  <image href="file:///Users/rashirajput/Documents/PODS%20AI%20WGMI/paytm-common-storybook/src/stories-common/PaymentFlow/story-assets/overlay-hero/fade.png" x="0" y="56" width="312" height="124"/>
+</svg>

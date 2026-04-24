@@ -1,0 +1,20 @@
+{
+  "name": "pods-ai-wgmi-local",
+  "interface": {
+    "displayName": "PODS AI WGMI (local plugins)"
+  },
+  "plugins": [
+    {
+      "name": "figma",
+      "source": {
+        "source": "local",
+        "path": "./plugins/figma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

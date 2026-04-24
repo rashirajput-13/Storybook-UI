@@ -1,0 +1,52 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  min-height: 100vh;
+  background: getColorVariable(--background-positive-strong);
+  border-radius: 32px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 116px 20px 40px;
+  box-sizing: border-box;
+}
+
+.tickerWrap {
+  width: 271px;
+  height: 271px;
+  flex-shrink: 0;
+}
+
+.tickerImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.copy {
+  width: 295px;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  color: getColorVariable(--text-neutral-inverse);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: -0.32px;
+}
+
+.title {
+  margin: 0;
+  color: getColorVariable(--text-neutral-inverse);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 36px;
+}

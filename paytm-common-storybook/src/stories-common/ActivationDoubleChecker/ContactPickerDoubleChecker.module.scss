@@ -1,0 +1,124 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  @include borderBox();
+  width: 100%;
+  min-height: 100vh;
+  background: getColorVariable(--surface-level-4);
+}
+
+.scroll {
+  @include borderBox();
+  width: min(100%, 376px);
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+/* Header — back arrow sits above the title block, matching screens 105/106. */
+.header {
+  padding: 0 12px 16px;
+}
+
+.headerBackOnly {
+  margin: 0 -12px;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.headerTitle {
+  margin: 0;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  color: getColorVariable(--text-neutral-strong);
+}
+
+.headerTitleHighlightDouble {
+  background: linear-gradient(
+    94deg,
+    #00568c 30%,
+    #05b8fb 56%,
+    #00568c 80%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.headerTitleHighlightChecker {
+  background: linear-gradient(
+    94deg,
+    #00568c 6%,
+    #05b8fb 30%,
+    #00568c 80%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.headerSubtitle {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: getColorVariable(--text-neutral-moderate);
+}
+
+/* Search — 12px margin from sides */
+.searchWrap {
+  padding: 0 12px;
+  margin-bottom: $gap-4xl;
+}
+
+/* Body sections — 24px gap between suggestion and contacts */
+.section {
+  &:not(:last-child) {
+    margin-bottom: $gap-4xl;
+  }
+}
+
+/* Section title — Figma: pl:16 pr:16 pt:8 pb:8 */
+.sectionTitle {
+  margin: 0;
+  padding: $padding-vertical-xl 16px;
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 700;
+  color: getColorVariable(--text-neutral-strong);
+}
+
+/* Suggestions grid — PODS PaymentsContactGrid with local card-shell layout only. */
+.suggestionsGridComponent {
+  width: calc(100% - 24px);
+  margin: 0 12px;
+  box-sizing: border-box;
+}
+
+.suggestionsGridCard {
+  border: 0 !important;
+  border-radius: $radius-3xl !important;
+}
+
+/* All Contacts card — Figma: x:12 w:352 r:24 gap:8 */
+.contactsCard {
+  width: calc(100% - 24px);
+  margin: 0 12px;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: $radius-3xl;
+  background: getColorVariable(--surface-level-1);
+  overflow: hidden;
+  box-sizing: border-box;
+}

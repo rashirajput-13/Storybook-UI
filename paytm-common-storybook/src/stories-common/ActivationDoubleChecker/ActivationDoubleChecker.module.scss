@@ -1,0 +1,174 @@
+@import "../../commonStyles/mixin";
+
+/* Activation flow section 233:1981 — colors from design tokens (DS_Setup). */
+
+.root {
+  @include borderBox();
+  width: 100%;
+  min-height: 100%;
+  background: getColorVariable(--surface-level-4);
+}
+
+.scroll {
+  @include borderBox();
+  width: 100%;
+  max-width: 376px;
+  margin: 0 auto;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: getColorVariable(--surface-level-4);
+  /* Figma screen frame has square corners; rounding here clipped the PP footer. */
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.progressRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $gap-s;
+  padding: 0 $padding-horizontal-3xl;
+  margin-top: $gap-m;
+  margin-bottom: $gap-2xl;
+}
+
+.progressSeg {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 2px;
+  border-radius: 10px;
+  background: getColorVariable(--background-offset-2-strong);
+}
+
+.progressSegActive {
+  background: getColorVariable(--icon-primary-medium);
+}
+
+/* 4 segments, equal weight */
+.progressSegW1 {
+  flex-grow: 1;
+}
+.progressSegW2 {
+  flex-grow: 1;
+}
+.progressSegW3 {
+  flex-grow: 1;
+}
+.progressSegW4 {
+  flex-grow: 1;
+}
+
+/* Figma Frame 2147224577 — fill Surface level 1 */
+.contentFrame {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: getColorVariable(--surface-level-1);
+}
+
+.hero {
+  width: 100%;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.heroImageWrap {
+  width: 100%;
+  max-width: 376px;
+  margin: 0 auto;
+}
+
+/* PNG @2× with alpha — hero sits on no-fill frame, inherits shell --surface-level-4. */
+.heroImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: top;
+  background: transparent;
+}
+
+.main {
+  flex: 1;
+  padding: $gap-3xl $padding-horizontal-3xl $padding-vertical-3xl;
+  @include flexBox(flex, stretch, flex-start, false, column, null, $gap-3xl);
+}
+
+.title {
+  margin: 0;
+  padding: 0 $padding-horizontal-s;
+  text-align: center;
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  background: linear-gradient(
+    93deg,
+    #00314f 15%,
+    #037fcc 56%,
+    #05bbff 58.16%,
+    #00314f 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Step 2: mixed blue-highlight + dark text (Figma node 233:14846, 22px 700) */
+.titleStep2 {
+  margin: 0;
+  padding: 0 $padding-horizontal-s;
+  text-align: center;
+  font-size: 22px;
+  line-height: 26px;
+  font-weight: 700;
+  color: getColorVariable(--text-neutral-strong);
+}
+
+.titleHighlight {
+  background: linear-gradient(
+    90deg,
+    #00568c 20%,
+    #05b8fb 59%,
+    #00568c 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  margin: 0;
+  padding: 0 $padding-horizontal-xs;
+  text-align: center;
+  @include getFontStyle(body-regular, getColorVariable(--text-neutral-strong));
+  line-height: 20px;
+}
+
+.cta {
+  width: 100%;
+  margin-top: $gap-m;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 24px;
+  padding: 0;
+  width: 100%;
+  flex-shrink: 0;
+  /* Same as content frame so PP footer PNG (transparent areas) matches Surface level 1 */
+  background: getColorVariable(--surface-level-1);
+  border-radius: 0;
+}
+
+.footerImg {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  vertical-align: top;
+  border-radius: 0;
+}

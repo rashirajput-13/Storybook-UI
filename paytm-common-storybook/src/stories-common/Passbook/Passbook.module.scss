@@ -1,0 +1,533 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  min-height: 100vh;
+  background: getColorVariable(--chips-background-offset-weak);
+}
+
+.scroll {
+  min-height: 100vh;
+  padding: 12px 0 24px;
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 0 12px;
+}
+
+.backBtn {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: getColorVariable(--icon-neutral-strong);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.screenTitle {
+  margin: 18px 0 0;
+  padding: 0 1px;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.4px;
+}
+
+.section {
+  margin-top: 28px;
+}
+
+.sectionTitle {
+  margin: 0;
+  padding: 0 16px;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+}
+
+.sectionHeader {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.historyActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.iconBtn {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: getColorVariable(--icon-neutral-strong);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.horizontalRow,
+.portfolioRow {
+  margin-top: 12px;
+  padding: 0 12px 4px;
+}
+
+.bankCard {
+  width: 168px;
+  min-width: 168px;
+  padding: 16px !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  background: getColorVariable(--surface-level-1) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.bankCardTop {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bankIdentity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bankLogo {
+  width: 22px;
+  height: 22px;
+  display: block;
+  object-fit: contain;
+}
+
+.bankName {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.bankSubtitle {
+  margin: 0;
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.historyLink {
+  width: fit-content;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: getColorVariable(--text-primary-medium);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.balanceBtn {
+  width: 136px !important;
+  height: 32px !important;
+  border-radius: 16px !important;
+  background: getColorVariable(--background-offset-2-medium) !important;
+  border: 1px solid getColorVariable(--border-offset-2-medium) !important;
+
+  [data-testid="label"] {
+    color: getColorVariable(--text-primary-medium) !important;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16px;
+  }
+}
+
+.graphicCard {
+  width: 135px;
+  min-width: 135px;
+  min-height: 162px;
+  border: 0;
+  padding: 0;
+  border-radius: 24px;
+  background: getColorVariable(--surface-level-1);
+  overflow: hidden;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.graphicCardMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 24px 10px 0;
+  box-sizing: border-box;
+}
+
+.graphicAddLeading {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.graphicAddCircleImg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.graphicAddIcon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    background: getColorVariable(--icon-primary-medium);
+    border-radius: 99px;
+  }
+
+  &::before {
+    width: 10px;
+    height: 2px;
+  }
+
+  &::after {
+    width: 2px;
+    height: 10px;
+  }
+}
+
+.graphicLabel {
+  width: 116px;
+}
+
+.graphicLabelLine {
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.graphicFooter {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.graphicFooterAsset,
+.graphicFooterProvidedAsset {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center bottom;
+  aspect-ratio: 9 / 4;
+}
+
+.portfolioRow {
+  margin-top: 12px;
+}
+
+.portfolioCard {
+  width: 192px;
+  min-width: 192px;
+  height: 68px;
+  border: 0;
+  padding: 10px;
+  border-radius: 34px;
+  background: getColorVariable(--surface-level-1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.portfolioCard:first-child {
+  width: 175px;
+  min-width: 175px;
+}
+
+.portfolioCardWide {
+  width: 215px;
+  min-width: 215px;
+}
+
+.portfolioVisualWrap {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.portfolioVisualImg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.portfolioText {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+}
+
+.portfolioTitle,
+.portfolioValue {
+  margin: 0;
+  text-align: left;
+}
+
+.portfolioTitle {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.portfolioValue {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.historyCard {
+  width: calc(100% - 24px);
+  margin: 14px auto 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  background: getColorVariable(--surface-level-1) !important;
+  overflow: hidden;
+}
+
+.historyCardHeader {
+  width: 100%;
+  min-height: 60px;
+  border: 0;
+  padding: 12px 12px 12px 12px;
+  background: getColorVariable(--background-offset-1-weak);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.monthTitle {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.monthHeaderTrailing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.totalSpentBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.totalSpentLabel {
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.totalSpentValue {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.monthChevron {
+  width: 16px;
+  height: 16px;
+  color: getColorVariable(--icon-primary-medium);
+}
+
+.historyList {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.historyRow {
+  margin: 0;
+}
+
+.historyRow + .historyRow {
+  border-top: 1px solid getColorVariable(--border-neutral-weak);
+}
+
+.historyRowBtn {
+  width: 100%;
+  min-height: 72px;
+  border: 0;
+  padding: 0 16px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.historyLeading {
+  width: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.groceryAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: getColorVariable(--background-offset-2-medium);
+  color: getColorVariable(--icon-primary-medium);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.historyMain {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.historyTexts {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.historyName {
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.historyMeta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.historySubtitle {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.historyBadge {
+  flex-shrink: 0;
+}
+
+.historyTrailing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.historyAmount {
+  margin: 0;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.creditAmount {
+  color: getColorVariable(--text-positive-strong);
+}
+
+.historySource {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.historySourceLabel {
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.historyBankLogo {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}

@@ -1,0 +1,294 @@
+@import "../../commonStyles/mixin";
+
+.root {
+  min-height: 100vh;
+  background: getColorVariable(--chips-background-offset-weak);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  position: relative;
+  height: 56px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  display: block;
+  width: 75px;
+  height: 23px;
+}
+
+.closeBtn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: getColorVariable(--icon-neutral-moderate);
+  display: grid;
+  place-items: center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.main {
+  padding: 16px 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.heroCopy {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.titleHighlight {
+  background-image: linear-gradient(
+    101.01deg,
+    #00568c 8.17%,
+    #0066a5 31.32%,
+    #05b8fb 66.81%,
+    #05b8fb 92.43%,
+    #00568c 105.87%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.expiryPill {
+  min-width: 166px;
+  height: 32px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: getColorVariable(--surface-level-1);
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.requestCard,
+.reviewCard {
+  background: getColorVariable(--surface-level-1);
+  border-radius: 24px;
+}
+
+.requestCard {
+  padding: 16px;
+}
+
+.requestHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.requestIdentity {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatarWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.avatarImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.requestMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: getColorVariable(--text-neutral-strong);
+}
+
+.requestEyebrow,
+.requestPhone {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.requestName {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.callBtn {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  padding: 0;
+  border-radius: 999px;
+  background: getColorVariable(--background-offset-2-medium);
+  color: getColorVariable(--icon-neutral-moderate);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.reviewCard {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.reviewRows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviewRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.reviewLabel {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.reviewValue {
+  color: getColorVariable(--text-neutral-strong);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.allowAction,
+.declineAction {
+  width: 100% !important;
+  height: 52px !important;
+  border-radius: 40px !important;
+  border: 0 !important;
+}
+
+.allowAction {
+  background: getColorVariable(--background-positive-weak) !important;
+
+  [data-testid="label"] {
+    color: getColorVariable(--text-positive-strong) !important;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+}
+
+.declineAction {
+  background: getColorVariable(--background-negative-weak) !important;
+
+  [data-testid="label"] {
+    color: getColorVariable(--text-negative-strong) !important;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+}
+
+.warningRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 43px;
+}
+
+.warningIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.warningText {
+  color: getColorVariable(--text-neutral-moderate);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 24px;
+  flex-shrink: 0;
+}
+
+.footerImg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 360px) {
+  .title {
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  .reviewValue {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .warningRow {
+    padding-left: 24px;
+  }
+}
