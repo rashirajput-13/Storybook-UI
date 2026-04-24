@@ -1,0 +1,131 @@
+---
+alwaysApply: false
+globs: paytm-common-storybook/src/stories-common/**/*.{tsx,scss}
+---
+
+# Figma → Storybook screen build — lessons learned
+
+Hard-won corrections from the Activation Double Checker build session. **Read before building any new screen** to avoid repeating these mistakes.
+
+---
+
+## 1. Asset exports: always use Figma PNGs, never reconstruct
+
+| Mistake | Correction |
+|---------|------------|
+| Rendered "paytm" as a plain `<span>` with CSS font styling | Export the actual **logo instance** from Figma as PNG @2× and use `<img>` |
+| Hand-built the PP footer with text nodes + SVG shield icon | Export the **entire footer frame** as a single PNG @2×; use `<img width="…" height="…">` |
+
+**Rule:** If Figma shows a branded element (logo, footer strip, badge), **export the node as PNG** — don't try to reconstruct it with CSS/text.
+
+---
+
+## 2. PNG transparency and background blending
+
+PNGs with alpha channels **blend into whatever background sits behind them**. You must match the correct surface fill.
+
+| Mistake | Correction |
+|---------|------------|
+| Placed hero PNG inside a `--surface-level-1` (white) frame when Figma's parent frame had **no fill** | Hero must sit **outside** the Level 1 content frame so it inherits the shell's `--surface-level-4` |
+| Added a CSS gradient overlay (`.heroFade`) on top of a PNG that already had built-in transparency | Remove the overlay entirely — the PNG alpha **is** the fade; any CSS layer fights it |
+| Used `background: #f2f2f7` on footer instead of the token | Footer uses `--surface-level-1` so transparent pixels in the PP footer PNG match the white content frame |
+
+**Rule:** Before placing any PNG, check its parent frame in Figma:
+- **Has a fill?** → set that token as `background` on the wrapper.
+- **No fill?** → leave `background` unset / transparent so it inherits from the outer shell.
+
+---
+
+## 3. Surface levels — read the Figma frame hierarchy
+
+| Mistake | Correction |
+|---------|------------|
+| Used hardcoded `#f5f5f5` everywhere | Use `getColorVariable(--surface-level-N)` from the design token system |
+| Applied `--surface-level-1` to everything, then `--surface-level-4` to everything | **Read each frame's fill in Figma individually** — different frames use different levels |
+
+**Typical screen structure (from this build):**
+
+```
+.root / .scroll  →  --surface-level-4  (shell, header, progress)
+  └ .hero        →  no fill (inherits level-4 from parent)
+  └ .contentFrame → --surface-level-1  (title, subtitle, CTA)
+  └ .footer      →  --surface-level-1  (PP footer PNG)
+```
+
+**Rule:** Walk the Figma layer tree. Note which frames have fills and which are transparent. Reproduce that exact hierarchy in code.
+
+---
+
+## 4. Don't add UI elements that aren't in the design
+
+| Mistake | Correction |
+|---------|------------|
+| Added a kebab/overflow menu (`MenuOverflowIcon`, `TrailingIcons`, `onOverflow` prop) to the header | The Figma design had **no trailing icons** — remove them entirely |
+
+**Rule:** Only add interactive elements (icons, menus, buttons) that are **visible in the Figma frame**. Don't assume standard patterns exist — verify first.
+
+---
+
+## 5. Corner radius: match the Figma frame, not a default
+
+| Mistake | Correction |
+|---------|------------|
+| `.scroll` used `border-radius: $radius-3xl` + `overflow: hidden`, which clipped the footer into rounded corners | Figma screen frame has **square corners** → set `border-radius: 0` |
+
+**Rule:** Check the Figma frame's corner radius explicitly. Don't apply a design-system default radius to a layout wrapper unless Figma shows it.
+
+---
+
+## 6. Logo / title centering in HeaderDefault
+
+`HeaderDefault` (large) uses `justify-content: space-between` on `.firstLine` with structure: **back | customContent | trailing**.
+
+| Mistake | Correction |
+|---------|------------|
+| Logo sat left-aligned inside the growing `customContent` area | Wrap the logo in a `display: flex; justify-content: center` container, **and** add an invisible `TrailingIcons` slot (same 24px width as the back button) to balance the row |
+
+**Rule:** For a **centered** custom title in `HeaderDefault`, you need both:
+1. A centering wrapper inside `customTitleComponent`
+2. A balancing trailing slot so left and right weights are equal
+
+---
+
+## 7. Progress bar: index 0 for the first screen
+
+| Mistake | Correction |
+|---------|------------|
+| Default `activeProgressIndex` was `1` (second segment) | First screen = index `0`; advance for subsequent steps |
+
+**Rule:** Progress segments are 0-indexed. The first screen in a flow always starts at `0`.
+
+---
+
+## 8. Image dimensions: use logical size, not pixel size
+
+| Mistake | Correction |
+|---------|------------|
+| Set `<img width={662} height={992}>` (the @2× pixel dimensions) | Use **logical** dimensions: `width={376} height={439}` for a @2× export |
+
+**Rule:** `width` / `height` attributes should be the **logical (1×)** size. The browser scales the @2× asset down for retina sharpness.
+
+---
+
+## 9. Story wrapper: match the artboard width
+
+| Mistake | Correction |
+|---------|------------|
+| Story shell used `maxWidth: 430` | Set `maxWidth` to match the Figma artboard width (e.g. `376`) for pixel-accurate edge-to-edge rendering |
+
+---
+
+## Pre-build checklist for new screens
+
+Before writing any code for a new Figma screen:
+
+1. **Walk the layer tree** — note each frame's name, fill (or lack of), and corner radius
+2. **Identify exportable assets** — logos, illustrations, footer strips, badges → export as PNG @2×
+3. **Map surface levels** — which frames use Level 1, Level 4, or no fill?
+4. **Check header composition** — what's actually in the header? Back only? Logo? Trailing icons?
+5. **Note the progress index** — which step in the flow is this screen?
+6. **Verify artboard width** — set the story shell `maxWidth` to match
+7. **PNG parents** — for every PNG, confirm the background it should blend into

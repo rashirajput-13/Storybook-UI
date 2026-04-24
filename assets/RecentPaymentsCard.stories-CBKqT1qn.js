@@ -1,0 +1,44 @@
+import{j as e}from"./jsx-runtime-D_zvdyIk.js";import{R}from"./iframe-D-eDQpsI.js";import{F as v}from"./chevron_right-zXG4eGZy.js";import{F as S}from"./star_on-Cy00Qwsp.js";import{t as g}from"./utils-DeMylK9-.js";import{c as o}from"./classNames-BKbzXw1d.js";import{A as y}from"./Avatar-BgmvRwA9.js";import{B as q}from"./Button-C6Xy9fwd.js";import{C as L}from"./Card-DftyS1bX.js";import{g as P}from"./utils-Bj5k7orJ.js";import"./preload-helper-Dp1pzeXC.js";import"./select_themed-98uQVH49.js";import"./Loader-BB4jwPuL.js";const T="_title_1m45k_6",U="_viewAllLabel_1m45k_6",V="_subtitle_1m45k_17",I="_avatarCaption_1m45k_25",D="_row_1m45k_33",W="_root_1m45k_46",F="_card_1m45k_55",O="_list_1m45k_63",M="_rowWithCaption_1m45k_87",$="_leading_1m45k_91",z="_leadingStack_1m45k_102",E="_avatarWrap_1m45k_110",G="_body_1m45k_126",K="_texts_1m45k_138",Y="_payWrap_1m45k_161",H="_payButton_1m45k_167",J="_footer_1m45k_173",Q="_viewAllButton_1m45k_185",X="_viewAllStatic_1m45k_186",Z="_viewAllChevron_1m45k_216",a={title:T,viewAllLabel:U,subtitle:V,avatarCaption:I,row:D,root:W,card:F,list:O,rowWithCaption:M,leading:$,leadingStack:z,avatarWrap:E,body:G,texts:K,payWrap:Y,payButton:H,footer:J,viewAllButton:Q,viewAllStatic:X,viewAllChevron:Z},ee="Pay",ae="View All",C=({items:i,payLabel:c=ee,onPayClick:l,viewAllLabel:m=ae,onViewAllClick:u,className:j,cardClassName:N})=>{const B=t=>{const{avatar:r}=t,p=r.starBadge?e.jsx(S,{"aria-hidden":!0}):void 0;return r.variant==="profile"?e.jsx(y,{type:"profile",size:"regular",iconType:r.starBadge?"action":void 0,Icon:p,avatarProfile:{imageURL:r.imageURL}}):e.jsx(y,{type:"initials",size:"regular",iconType:r.starBadge?"action":void 0,Icon:p,avatarInitials:{initials:r.initials,initialsColor:r.initialsColor}})};return e.jsx("div",{className:o(a.root,j),"data-testid":"recent-payments-card",children:e.jsxs(L,{customClass:o(a.card,N),children:[e.jsx("div",{className:a.list,role:"list",children:i.map(t=>e.jsxs("div",{className:o(a.row,t.captionUnderAvatar&&a.rowWithCaption),role:"listitem","data-testid":`recent-payments-row-${t.id}`,children:[e.jsx("div",{className:a.leading,children:e.jsxs("div",{className:a.leadingStack,children:[e.jsx("div",{className:a.avatarWrap,children:B(t)}),t.captionUnderAvatar?e.jsx("span",{className:a.avatarCaption,children:t.captionUnderAvatar}):null]})}),e.jsxs("div",{className:a.body,children:[e.jsxs("div",{className:a.texts,children:[e.jsx("p",{className:a.title,children:t.title}),e.jsx("p",{className:a.subtitle,children:t.subtitle})]}),e.jsx("div",{className:a.payWrap,children:e.jsx(q,{type:"tonal",size:"small",customClass:a.payButton,label:c,ariaLabel:`${c} ${t.title}`,onClick:()=>g(()=>l==null?void 0:l(t.id))})})]})]},t.id))}),u?e.jsx("div",{className:a.footer,children:e.jsxs("button",{type:"button",className:a.viewAllButton,"data-testid":"recent-payments-view-all",onClick:()=>g(u),children:[e.jsx("span",{className:a.viewAllLabel,children:m}),e.jsx(v,{className:a.viewAllChevron,"aria-hidden":!0})]})}):e.jsx("div",{className:a.footer,children:e.jsxs("div",{className:a.viewAllStatic,"data-testid":"recent-payments-view-all-static",children:[e.jsx("span",{className:a.viewAllLabel,children:m}),e.jsx(v,{className:a.viewAllChevron,"aria-hidden":!0})]})})]})})},d=R.memo(C);C.__docgenInfo={description:"",methods:[],displayName:"RecentPaymentsCard",props:{items:{required:!0,tsType:{name:"Array",elements:[{name:"signature",type:"object",raw:`{
+  id: string;
+  title: string;
+  subtitle: string;
+  avatar: RecentPaymentsAvatar;
+  /** e.g. "Business" — chip under the avatar */
+  captionUnderAvatar?: string;
+}`,signature:{properties:[{key:"id",value:{name:"string",required:!0}},{key:"title",value:{name:"string",required:!0}},{key:"subtitle",value:{name:"string",required:!0}},{key:"avatar",value:{name:"union",raw:`| {
+    variant: "profile";
+    imageURL: string;
+    starBadge?: boolean;
+  }
+| {
+    variant: "initials";
+    initials: string;
+    initialsColor: InitialsColorType;
+    starBadge?: boolean;
+  }`,elements:[{name:"signature",type:"object",raw:`{
+  variant: "profile";
+  imageURL: string;
+  starBadge?: boolean;
+}`,signature:{properties:[{key:"variant",value:{name:"literal",value:'"profile"',required:!0}},{key:"imageURL",value:{name:"string",required:!0}},{key:"starBadge",value:{name:"boolean",required:!1}}]}},{name:"signature",type:"object",raw:`{
+  variant: "initials";
+  initials: string;
+  initialsColor: InitialsColorType;
+  starBadge?: boolean;
+}`,signature:{properties:[{key:"variant",value:{name:"literal",value:'"initials"',required:!0}},{key:"initials",value:{name:"string",required:!0}},{key:"initialsColor",value:{name:"union",raw:`| "lavender"
+| "water"
+| "pepperMint"
+| "frostedMint"
+| "sprout"
+| "earlyDawn"
+| "wheatField"
+| "mistyRose"
+| "softPeach"
+| "lightRose"
+| "purpleChalk"
+| "plum"
+| "random"
+| "deterministic"`,elements:[{name:"literal",value:'"lavender"'},{name:"literal",value:'"water"'},{name:"literal",value:'"pepperMint"'},{name:"literal",value:'"frostedMint"'},{name:"literal",value:'"sprout"'},{name:"literal",value:'"earlyDawn"'},{name:"literal",value:'"wheatField"'},{name:"literal",value:'"mistyRose"'},{name:"literal",value:'"softPeach"'},{name:"literal",value:'"lightRose"'},{name:"literal",value:'"purpleChalk"'},{name:"literal",value:'"plum"'},{name:"literal",value:'"random"'},{name:"literal",value:'"deterministic"'}],required:!0}},{key:"starBadge",value:{name:"boolean",required:!1}}]}}],required:!0}},{key:"captionUnderAvatar",value:{name:"string",required:!1},description:'e.g. "Business" — chip under the avatar'}]}}],raw:"RecentPaymentsItem[]"},description:""},payLabel:{required:!1,tsType:{name:"string"},description:'Default "Pay"',defaultValue:{value:'"Pay"',computed:!1}},onPayClick:{required:!1,tsType:{name:"signature",type:"function",raw:"(id: string) => void",signature:{arguments:[{type:{name:"string"},name:"id"}],return:{name:"void"}}},description:""},viewAllLabel:{required:!1,tsType:{name:"string"},description:'Default "View All"',defaultValue:{value:'"View All"',computed:!1}},onViewAllClick:{required:!1,tsType:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}}},description:""},className:{required:!1,tsType:{name:"string"},description:""},cardClassName:{required:!1,tsType:{name:"string"},description:""}}};const te=""+new URL("payment-contact-profile@3x-C-xO7Ye1.png",import.meta.url).href,{action:_}=__STORYBOOK_MODULE_ACTIONS__,ie="https://www.figma.com/design/e58GKvGTgkVs6jputDoINS/Design-Standardisation-for-Gen-AI?node-id=252-7108",re=[{id:"1",title:"Aastha Bhat",subtitle:"₹1400 sent on 29th Oct",avatar:{variant:"initials",initials:"AB",initialsColor:"sprout",starBadge:!0}},{id:"2",title:"Ravi Kumar",subtitle:"₹100 received on 28th Oct",avatar:{variant:"profile",imageURL:te,starBadge:!0}},{id:"3",title:"Sameer Enterprise",subtitle:"₹4,200 sent on 10th Dec",captionUnderAvatar:"Business",avatar:{variant:"initials",initials:"SE",initialsColor:"water",starBadge:!1}}],ne="\n**Layout:** **Card** (24px radius, surface-1) · rows **72px** min-height, **16px** horizontal inset · **Avatar** `regular` **48×48** with optional **action** star (**star_on** ultra-icon) · **Pay** = **Button** `tonal` `small` with Figma padding (**16×4**).\n\n**Type:** Title **title4-medium** · subtitle **body-regular** **text-neutral-moderate** · “Business” chip **caption-semibold** on **background-offset-2-weak** · **View All** **title4-semibold**.\n\n**Asset:** Profile photo is a **128×128 PNG** export from Figma (`@3x` naming); swap via `imageURL` per row.\n",b=({children:i})=>e.jsx("div",{style:{padding:16,maxWidth:400,boxSizing:"border-box",background:"var(--surface-level-4)"},children:i}),fe={title:"PODS Components - New/RecentPaymentsCard",component:d,args:{items:re,onPayClick:_("pay"),onViewAllClick:_("viewAll")},parameters:{layout:"fullscreen",docs:{description:{component:`${P(ie,"Figma — Payments / Recent Payments (252:7108)")}${ne}`}}}},s=i=>e.jsx(b,{children:e.jsx(d,{...i})}),n=i=>e.jsx(b,{children:e.jsx(d,{...i,onViewAllClick:void 0})});n.storyName="View all (non-interactive)";s.__docgenInfo={description:"",methods:[],displayName:"Default"};n.__docgenInfo={description:"",methods:[],displayName:"ViewAllStatic"};var w,f,h;s.parameters={...s.parameters,docs:{...(w=s.parameters)==null?void 0:w.docs,source:{originalSource:`args => <Shell>
+    <RecentPaymentsCard {...args} />
+  </Shell>`,...(h=(f=s.parameters)==null?void 0:f.docs)==null?void 0:h.source}}};var x,A,k;n.parameters={...n.parameters,docs:{...(x=n.parameters)==null?void 0:x.docs,source:{originalSource:`args => <Shell>
+    <RecentPaymentsCard {...args} onViewAllClick={undefined} />
+  </Shell>`,...(k=(A=n.parameters)==null?void 0:A.docs)==null?void 0:k.source}}};const he=["Default","ViewAllStatic"];export{s as Default,n as ViewAllStatic,he as __namedExportsOrder,fe as default};

@@ -1,0 +1,1 @@
+const r=function(...n){return n.reduce((e,s)=>{if(typeof s=="string")e.push(s);else if(typeof s=="object"&&Object.keys(s).length)for(const t in s)s.hasOwnProperty(t)&&s[t]&&e.push(t);return e},[]).join(" ")};export{r as c};
